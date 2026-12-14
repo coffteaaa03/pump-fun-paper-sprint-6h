@@ -14,7 +14,7 @@ Strategy, after grading several variants on the dev window and cutting the loser
   take-profit +18%, stop −10%, out within 10 slots or on creator sell, one entry per coin.
 - **Guardrail probes**: 0.0125 SOL round trips on liquid, near-high curves, paced to
   reach 26 distinct coins (bar: 20 coins × ≥0.01 SOL round trips, drawdown ≤50%).
-- **Caps**: ≤4 main positions, ≤0.55 SOL at cost, no new main entries after −0.35 SOL
+- **Caps**: ≤4 main positions, ≤0.20 SOL at cost including in-flight stakes, no new main entries after −0.12 SOL
   marked loss. A completion-ride sleeve was tested, graded badly, and is disabled.
 
 Run: `node main.ts` (Node 22+, speaks the replay protocol on stdin/stdout).
